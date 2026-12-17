@@ -18,19 +18,18 @@ public class CwiczenieClient implements ClientModInitializer {
                 ClientCommandManager.literal("ćwiczenie")
                     .executes(context -> {
 
-                        Minecraft.getInstance().player.displayClientMessage(
-                            Component.literal("otworzGui();"),
-                            false
-                        );
+                        otworzGui();
 
                         return 1;
                     })
             );
 
         });
+
     }
-    
+
     private void otworzGui() {
-    System.out.println("Otwieranie GUI!");
+        System.out.println("Otwieranie GUI!");
     }
+
 }

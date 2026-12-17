@@ -19,7 +19,7 @@ public class CwiczenieClient implements ClientModInitializer {
                     .executes(context -> {
 
                         Minecraft.getInstance().player.displayClientMessage(
-                            Component.literal("Komenda działa!"),
+                            Component.literal("otworzGui();"),
                             false
                         );
 
@@ -29,5 +29,7 @@ public class CwiczenieClient implements ClientModInitializer {
 
         });
 
+    private void otworzGui() {
+    System.out.println("Otwieranie GUI!");
     }
 }

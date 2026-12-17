@@ -28,7 +28,7 @@ public class CwiczenieClient implements ClientModInitializer {
             );
 
         });
-
+    }
     private void otworzGui() {
     System.out.println("Otwieranie GUI!");
     }
